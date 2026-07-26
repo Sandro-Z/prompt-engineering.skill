@@ -1,0 +1,13 @@
+interface:
+  display_name: Prompt Architect｜提示词架构师
+  short_description: 将模糊需求转成可执行、可审计、可复用的高质量提示词与 AI 工作流
+  default_prompt: 使用 $prompt-architect 将我的自然语言需求改写成可直接复制的高质量提示词。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
